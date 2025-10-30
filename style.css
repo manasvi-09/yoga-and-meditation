@@ -1,0 +1,48 @@
+body { font-family: 'Poppins', sans-serif; margin:0; padding:0; scroll-behavior:smooth;}
+.marquee { background:#22a699; color:#fff; padding:10px; font-weight:bold; }
+
+/* Hero */
+.hero { position: relative; height:80vh; display:flex; flex-direction:column; justify-content:center; align-items:center; color:white; text-align:center; }
+.bg-video { position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; z-index:-1; }
+.overlay { position:absolute; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.5); z-index:-1; }
+.animate-title { animation: fadeIn 2s ease-in; font-size:3rem; }
+.animate-subtitle { animation: fadeIn 3s ease-in; font-size:1.5rem; margin:10px 0; }
+.cta-btn { background:#22a699; border:none; padding:12px 25px; border-radius:8px; cursor:pointer; font-size:1rem; color:white; transition:0.3s; }
+.cta-btn:hover { background:#1c887e; transform:scale(1.05); }
+
+/* Sections */
+section { padding:40px 20px; }
+.asanas-section, .meditation-section { background:#e6f7f0; }
+h2 { text-align:center; margin-bottom:30px; color:#1c887e; }
+
+/* Cards */
+.cards-container { display:flex; gap:20px; flex-wrap:wrap; justify-content:center; }
+.card { background:white; border-radius:15px; padding:15px; width:220px; text-align:center; box-shadow:0 8px 20px rgba(0,0,0,0.1); transition: transform 0.3s, box-shadow 0.3s; }
+.card:hover { transform: translateY(-10px); box-shadow:0 15px 30px rgba(0,0,0,0.2);}
+.card img { width:100%; border-radius:10px; margin-bottom:10px; }
+
+.plans-section { background:#d1f0e0; padding:50px 20px; }
+.plan-card { text-align:center; padding:20px; border-radius:15px; box-shadow:0 8px 20px rgba(0,0,0,0.1); transition: transform 0.3s, box-shadow 0.3s; width:250px; }
+.plan-card:hover { transform: translateY(-10px); box-shadow:0 15px 30px rgba(0,0,0,0.2);}
+.plan-card h3 { color:#1c887e; margin-bottom:10px; }
+.plan-card p { font-weight:bold; margin-bottom:15px; }
+.plan-card ul { text-align:left; margin-bottom:15px; }
+.plan-card li { margin-bottom:8px; }
+.plan-card button { background:#22a699; color:white; border:none; padding:10px 20px; border-radius:8px; cursor:pointer; transition:0.3s; }
+.plan-card button:hover { background:#1c887e; transform:scale(1.05);}
+
+/* Form */
+#joinFormSection { background:#f0f8f5; border-radius:10px; margin:20px auto; padding:20px; width:90%; max-width:450px; text-align:center;}
+#joinForm input, #joinForm select, #joinForm button { width:100%; padding:12px; margin:10px 0; border-radius:8px; border:1px solid #ccc; font-size:1rem; }
+#joinForm button { background:#22a699; color:white; border:none; cursor:pointer; transition:0.3s; }
+#joinForm button:hover { background:#1c887e; transform:scale(1.05); }
+
+/* Animations */
+@keyframes fadeIn { from {opacity:0; transform:translateY(-20px);} to {opacity:1; transform:translateY(0);} }
+
+/* Responsive */
+@media(max-width:768px){
+  .cards-container { flex-direction:column; align-items:center; }
+  .hero h1 { font-size:2rem; }
+  .hero p { font-size:1rem; }
+}
